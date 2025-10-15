@@ -1,1 +1,3 @@
-So this is just a git practice. I will make it also a new branching timeline
+
+So this is just a git practice and it also acts as a branched timeline for Tuboedit now
+
