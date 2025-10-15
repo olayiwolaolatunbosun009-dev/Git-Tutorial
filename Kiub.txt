@@ -1,1 +1,3 @@
-This is where I put everything I achieve every day. Today I am starting this new process of documenting everything and putting it all into GIT
+This is where I put everything I achieve every day. Today I am starting this new process of documenting everything and putting it all into GIT.
+
+I just created a new branch and I am trying to get to know the difference between both branches
